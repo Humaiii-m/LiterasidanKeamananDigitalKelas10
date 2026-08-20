@@ -1,0 +1,6 @@
+{
+  "name": "Digital Citizen - Cerdas, Aman, & Beretika",
+  "description": "Media pembelajaran interaktif literasi digital untuk siswa SMA Kelas 10 dengan game simulasi keamanan, etika, kolaborasi digital, kuis tantangan, dan refleksi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
